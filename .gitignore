@@ -1,0 +1,12 @@
+config/env/*.credentials.yaml
+
+# Robot Framework output
+results/
+output.xml
+log.html
+report.html
+
+# Python
+__pycache__/
+*.pyc
+.env

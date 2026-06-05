@@ -1,0 +1,11 @@
+environment:
+  base_url: "https://www.saucedemo.com/"
+  inventory_url: "https://www.saucedemo.com/inventory.html"
+  browser: "chrome"
+  env_name: "UAT"
+
+messages:
+  wrong: "Epic sadface: Username and password do not match any user in this service"
+  locked: "Epic sadface: Sorry, this user has been locked out."
+  empty: "Epic sadface: Username is required"
+  title: "Products"
